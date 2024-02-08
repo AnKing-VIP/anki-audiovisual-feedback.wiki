@@ -1,0 +1,16 @@
+Created by [Foxy_null](https://github.com/Foxy-null) ([Twitter](https://twitter.com/foxy_null))([Reddit](https://www.reddit.com/user/Foxy_null))
+## Info
+
+- Minecraft - Theme designed for Minecraft lovers.
+- You will get an incentive achievement for completing today's card review.
+> Wanna collect items? Try using with [AnkiCraft add-on](https://github.com/Foxy-null/AnkiCraft)
+
+## Congrats Screen Demo
+
+https://github.com/AnKing-VIP/anki-audiovisual-feedback/assets/72304646/ed1c1baa-c188-45b8-9da7-3fe26abd83a6
+
+
+## Screenshots
+
+![anki_20240208_154927_558](https://github.com/AnKing-VIP/anki-audiovisual-feedback/assets/72304646/b7dd3fe0-6b19-4423-8317-774ac8105f44)
+![anki_20240208_153739_557](https://github.com/AnKing-VIP/anki-audiovisual-feedback/assets/72304646/b8a7736e-d896-45b7-92a5-5c46f1ef0ac7)
