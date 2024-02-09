@@ -7,7 +7,7 @@ Created by [Foxy_null](https://github.com/Foxy-null) ([Twitter](https://twitter.
 
 ## Congrats Screen Demo
 
-https://github.com/AnKing-VIP/anki-audiovisual-feedback/assets/72304646/ed1c1baa-c188-45b8-9da7-3fe26abd83a6
+https://github.com/AnKing-VIP/anki-audiovisual-feedback/assets/72304646/43e82690-31f9-41f9-8066-e74150201a4d
 
 
 ## Screenshots
