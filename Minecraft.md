@@ -14,6 +14,7 @@ https://github.com/AnKing-VIP/anki-audiovisual-feedback/assets/72304646/43e82690
 
 ![anki_20240208_154927_558](https://github.com/AnKing-VIP/anki-audiovisual-feedback/assets/72304646/b7dd3fe0-6b19-4423-8317-774ac8105f44)
 ![anki_20240208_153739_557](https://github.com/AnKing-VIP/anki-audiovisual-feedback/assets/72304646/b8a7736e-d896-45b7-92a5-5c46f1ef0ac7)
+And more…
 
 ## Download
 
