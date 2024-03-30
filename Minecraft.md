@@ -19,4 +19,8 @@ See the rest achievements for yourself!
 
 ## Download
 
-[Manual download link here](https://github.com/Foxy-null/AnkiCraft/raw/main/Minecraft.zip)
+- [Minecraft.zip](https://github.com/Foxy-null/AnkiCraft/raw/main/Minecraft.zip)
+   - Use this file if you don't use [AnkiCraft](https://github.com/Foxy-null/AnkiCraft) add-on.
+
+- [AnkiCraft.zip](https://github.com/Foxy-null/AnkiCraft/raw/main/Minecraft.zip)
+   - Use this file if you use [AnkiCraft](https://github.com/Foxy-null/AnkiCraft) add-on.
